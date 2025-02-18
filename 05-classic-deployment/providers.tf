@@ -26,8 +26,9 @@ provider "aws" {
     tags = {
       event  = "AWS User Group Mumbai"
       author = "amod.kadam"
-      venue  = "Andheri"
+      venue  = "ITM Design School - Andheri "
       date   = "22-Feb-2025"
+
     }
 
   }
